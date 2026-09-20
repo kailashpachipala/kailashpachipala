@@ -47,7 +47,7 @@ Real-world Applications
 * 🔹 Explainable AI
 * 🔹 Cloud architecture
 * 🔹 Local LLM experimentation
-* 🔹 MLOps and production-oriented AI workflows
+* 🔹 production-oriented AI workflows
 
 ---
 
@@ -109,7 +109,6 @@ A project focused on using **Machine Learning, GIS and structured project data**
 * 🤖 Machine Learning prediction
 * 📈 Risk analysis
 * 🔍 Explainable risk factors
-* 🗺️ GIS / land parcel information
 * 👨‍💼 Administrative workflow
 * 📋 Project and parcel management
 
