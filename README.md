@@ -154,24 +154,7 @@ A full-stack healthcare-oriented application concept focused on connecting intel
 
 ---
 
-## 🧭 College Navigation System
 
-### Interactive Campus Navigation
-
-A campus navigation concept combining **interactive maps, QR-based access and location-based navigation**.
-
-### Features explored
-
-* 📍 Campus navigation
-* 🗺️ Map integration
-* 📱 QR-based navigation entry
-* 🏫 Interactive campus experience
-* 🚶 Location-aware navigation
-
-**Technologies:**
-`Maps` `QR` `Mobile/Web Development`
-
----
 
 ## 🍽️ Machine Learning on Restaurant Data
 
