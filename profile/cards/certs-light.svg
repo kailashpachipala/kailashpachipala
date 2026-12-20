@@ -1,15 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="450" height="210" viewBox="0 0 450 210" role="img" aria-label="Certifications: AZ-900, AI-900, Oracle OCI Generative AI Professional">
-<title>Certifications: AZ-900, AI-900, Oracle OCI Generative AI Professional</title>
-<rect x="0.5" y="0.5" width="449" height="209" rx="18" fill="#FBFAF6" stroke="#DDD8CC"/>
-<rect x="28" y="30" width="5" height="150" rx="2.5" fill="#CDF564"/>
-<text x="52" y="48" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8A867B" text-anchor="start" letter-spacing="1.6">CERTIFICATIONS</text>
-<rect x="52" y="68" width="61" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="82.6" y="85.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">AZ-900</text>
-<text x="140" y="86" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">Azure Fundamentals</text>
-<text x="422" y="86" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="500" fill="#8A867B" text-anchor="end">Apr 2026</text>
-<rect x="52" y="112" width="61" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="82.6" y="129.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">AI-900</text>
-<text x="140" y="130" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">Azure AI Fundamentals</text>
-<text x="422" y="130" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="500" fill="#8A867B" text-anchor="end">Jun 2026</text>
-<rect x="52" y="156" width="40" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="71.8" y="173.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">OCI</text>
-<text x="140" y="174" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">Oracle GenAI Professional</text>
-<text x="422" y="174" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="500" fill="#8A867B" text-anchor="end">2025</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-label="Certifications: AZ-900, AI-900, Oracle OCI Generative AI Professional, Cisco Python Essentials 1, Cisco C Essentials 1, Microsoft Power BI, NVIDIA Getting Started with AI on Jetson Nano, Anthropic Claude Code in Action">
+<title>Certifications: AZ-900, AI-900, Oracle OCI Generative AI Professional, Cisco Python Essentials 1, Cisco C Essentials 1, Microsoft Power BI, NVIDIA Getting Started with AI on Jetson Nano, Anthropic Claude Code in Action</title>
+<rect x="0.5" y="0.5" width="899" height="319" rx="18" fill="#FBFAF6" stroke="#DDD8CC"/>
+<rect x="32" y="34" width="5" height="252" rx="2.5" fill="#CDF564"/>
+<text x="60" y="56" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8A867B" text-anchor="start" letter-spacing="1.6">CERTIFICATIONS</text>
+<text x="856" y="56" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8A867B" text-anchor="end">8 COMPLETED</text>
+<rect x="60" y="86" width="61" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="90.6" y="103.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">AZ-900</text>
+<text x="137.2" y="104" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161616" text-anchor="start">Microsoft Azure Fundamentals</text>
+<text x="137.2" y="124" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#8A867B" text-anchor="start">Apr 2026</text>
+<rect x="468" y="86" width="61" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="498.6" y="103.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">AI-900</text>
+<text x="545.2" y="104" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161616" text-anchor="start">Microsoft Azure AI Fundamentals</text>
+<text x="545.2" y="124" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#8A867B" text-anchor="start">Jun 2026</text>
+<rect x="60" y="138" width="40" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="79.8" y="155.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">OCI</text>
+<text x="115.6" y="156" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161616" text-anchor="start">Oracle GenAI Professional</text>
+<text x="115.6" y="176" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#8A867B" text-anchor="start">2025</text>
+<rect x="468" y="138" width="54" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="495.0" y="155.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">CISCO</text>
+<text x="538.0" y="156" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161616" text-anchor="start">Python Essentials 1</text>
+<rect x="60" y="190" width="54" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="87.0" y="207.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">CISCO</text>
+<text x="130.0" y="208" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161616" text-anchor="start">C Essentials 1</text>
+<rect x="468" y="190" width="83" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="509.4" y="207.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">MICROSOFT</text>
+<text x="566.8" y="208" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161616" text-anchor="start">Power BI</text>
+<rect x="60" y="242" width="61" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="90.6" y="259.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">NVIDIA</text>
+<text x="137.2" y="260" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161616" text-anchor="start">Getting Started with AI on Jetson Nano</text>
+<rect x="468" y="242" width="83" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="509.4" y="259.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">ANTHROPIC</text>
+<text x="566.8" y="260" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161616" text-anchor="start">Claude Code in Action</text>
 </svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Hackathons participated: Google WOW Vizag Hackathon 2026, Razorpay Hackathon, We Are Developers Hackathon, AWS ML Hackathon">
+<title>Hackathons participated: Google WOW Vizag Hackathon 2026, Razorpay Hackathon, We Are Developers Hackathon, AWS ML Hackathon</title>
+<rect x="0.5" y="0.5" width="899" height="279" rx="18" fill="#161616" stroke="#2A2A2A"/>
+<rect x="32" y="34" width="5" height="212" rx="2.5" fill="#CDF564"/>
+<text x="60" y="56" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#77746E" text-anchor="start" letter-spacing="1.6">HACKATHONS PARTICIPATED</text>
+<circle cx="68" cy="97" r="4" fill="#CDF564"/>
+<text x="86" y="102" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F1EA" text-anchor="start">Google WOW Vizag Hackathon  ·  2026</text>
+<text x="86" y="123" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A8A59E" text-anchor="start">AI/ML Developer — AI agricultural intelligence platform</text>
+<circle cx="68" cy="143" r="4" fill="#CDF564"/>
+<text x="86" y="148" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F1EA" text-anchor="start">Razorpay Hackathon</text>
+<text x="86" y="169" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A8A59E" text-anchor="start">AI Recovery Agent — n8n automation for failed-payment recovery</text>
+<circle cx="68" cy="189" r="4" fill="#CDF564"/>
+<text x="86" y="194" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F1EA" text-anchor="start">We Are Developers Hackathon</text>
+<text x="86" y="215" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A8A59E" text-anchor="start">Smart Tablekeeper (Dineora AI) — LLM-powered restaurant reservations</text>
+<circle cx="68" cy="235" r="4" fill="#CDF564"/>
+<text x="86" y="240" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F1EA" text-anchor="start">AWS ML Hackathon</text>
+<text x="86" y="261" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A8A59E" text-anchor="start">Machine-learning project built on AWS</text>
+</svg>

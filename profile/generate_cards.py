@@ -89,14 +89,13 @@ def hero():
     # open-to pill
     pill = "● OPEN TO REMOTE INTERNSHIPS"
     w = 24 + len(pill) * 7.4
-    b.append(f'<rect x="{900 - 44 - w:.0f}" y="42" width="{w:.0f}" height="30" rx="15" fill="{t["accent"]}"/>')
-    b.append(text(900 - 44 - w / 2, 62, pill, 11.5, t["accent_text"], 700, MONO, anchor="middle", spacing="0.6"))
+    b.append(f'<rect x="{900 - 44 - w:.0f}" y="42" width="{w:.0f}" height="30" rx="15" fill="none" stroke="{t["accent"]}"/>')
+    b.append(text(900 - 44 - w / 2, 62, pill, 11.5, t["accent"], 700, MONO, anchor="middle", spacing="0.6"))
     b.append(text(70, 158, "Kailash", 84, t["text"], 800, spacing="-2"))
-    b.append(text(70, 240, "Pachipala", 84, "none", 800, spacing="-2",
-                  style="stroke:#CDF564;stroke-width:1.6"))
-    b.append(text(72, 288, "AI/ML + Cloud Builder", 27, t["accent"], 700))
-    b.append(text(72, 322, "Building practical AI products, cloud projects, and", 17, t["muted"]))
-    b.append(text(72, 346, "websites for real people — from Kakinada, India.", 17, t["muted"]))
+    b.append(text(70, 240, "Pachipala", 84, t["text"], 800, spacing="-2"))
+    b.append(text(72, 288, "BTech AI & ML Student  ·  Cloud & AI Builder", 25, t["accent"], 700))
+    b.append(text(72, 322, "Focused on machine learning, generative AI, and cloud", 17, t["muted"]))
+    b.append(text(72, 346, "technologies — building practical, deployable solutions.", 17, t["muted"]))
     b.append(f'<line x1="72" y1="368" x2="856" y2="368" stroke="{t["border"]}"/>')
     cols = [("STUDYING", "BTech AI & ML · Aditya University '29"),
             ("BASED IN", "Kakinada, Andhra Pradesh"),
@@ -112,7 +111,7 @@ def hero():
 # ---------------------------------------------------------------- cards
 def stats(t):
     b = [accent_bar(28, 30, 150, t), label(52, 48, "At a glance", t)]
-    cells = [("27", "public repositories"), ("3", "certifications"),
+    cells = [("27", "public repositories"), ("8", "certifications"),
              ("9.78", "CGPA so far"), ("2029", "BTech graduation")]
     for i, (num, cap) in enumerate(cells):
         x = 52 + (i % 2) * 196
@@ -120,22 +119,49 @@ def stats(t):
         b.append(text(x, y, num, 34, t["text"], 800))
         b.append(text(x, y + 22, cap, 12.5, t["muted"]))
     return svg(450, 210, "\n".join(b),
-               "At a glance: 27 public repositories, 3 certifications, 9.78 CGPA, class of 2029", t)
+               "At a glance: 27 public repositories, 8 certifications, 9.78 CGPA, class of 2029", t)
 
 
 def certs(t):
-    b = [accent_bar(28, 30, 150, t), label(52, 48, "Certifications", t)]
-    rows = [("AZ-900", "Azure Fundamentals", "Apr 2026"),
-            ("AI-900", "Azure AI Fundamentals", "Jun 2026"),
-            ("OCI", "Oracle GenAI Professional", "2025")]
+    rows = [("AZ-900", "Microsoft Azure Fundamentals", "Apr 2026"),
+            ("AI-900", "Microsoft Azure AI Fundamentals", "Jun 2026"),
+            ("OCI", "Oracle GenAI Professional", "2025"),
+            ("CISCO", "Python Essentials 1", ""),
+            ("CISCO", "C Essentials 1", ""),
+            ("MICROSOFT", "Power BI", ""),
+            ("NVIDIA", "Getting Started with AI on Jetson Nano", ""),
+            ("ANTHROPIC", "Claude Code in Action", "")]
+    b = [accent_bar(32, 34, 252, t), label(60, 56, "Certifications", t),
+         text(856, 56, "8 COMPLETED", 11.5, t["faint"], 600, MONO, anchor="end")]
     for i, (code, name, when) in enumerate(rows):
-        y = 86 + i * 44
-        c, _ = chip(52, y - 18, code, t, mono=True)
+        x = 60 + (i % 2) * 408
+        y = 104 + (i // 2) * 52
+        c, w = chip(x, y - 18, code, t, mono=True)
         b.append(c)
-        b.append(text(140, y, name, 14.5, t["text"], 600))
-        b.append(text(422, y, when, 12, t["faint"], 500, MONO, anchor="end"))
-    return svg(450, 210, "\n".join(b),
-               "Certifications: AZ-900, AI-900, Oracle OCI Generative AI Professional", t)
+        b.append(text(x + w + 16, y, name, 14, t["text"], 600))
+        if when:
+            b.append(text(x + w + 16, y + 20, when, 11, t["faint"], 500, MONO))
+    return svg(900, 320, "\n".join(b),
+               "Certifications: AZ-900, AI-900, Oracle OCI Generative AI Professional, Cisco Python Essentials 1, Cisco C Essentials 1, Microsoft Power BI, NVIDIA Getting Started with AI on Jetson Nano, Anthropic Claude Code in Action", t)
+
+
+def hackathons(t):
+    rows = [("Google WOW Vizag Hackathon", "2026",
+             "AI/ML Developer — AI agricultural intelligence platform"),
+            ("Razorpay Hackathon", "",
+             "AI Recovery Agent — n8n automation for failed-payment recovery"),
+            ("We Are Developers Hackathon", "",
+             "Smart Tablekeeper (Dineora AI) — LLM-powered restaurant reservations"),
+            ("AWS ML Hackathon", "",
+             "Machine-learning project built on AWS")]
+    b = [accent_bar(32, 34, 212, t), label(60, 56, "Hackathons participated", t)]
+    for i, (name, when, desc) in enumerate(rows):
+        y = 102 + i * 46
+        b.append(f'<circle cx="68" cy="{y - 5}" r="4" fill="{t["accent"]}"/>')
+        b.append(text(86, y, name + (f"  ·  {when}" if when else ""), 16, t["text"], 700))
+        b.append(text(86, y + 21, desc, 13, t["muted"]))
+    return svg(900, 280, "\n".join(b),
+               "Hackathons participated: Google WOW Vizag Hackathon 2026, Razorpay Hackathon, We Are Developers Hackathon, AWS ML Hackathon", t)
 
 
 def languages(t):
@@ -168,7 +194,7 @@ def now(t):
          text(60, 58, "NOW", 21, t["text"], 800, spacing="1"),
          text(122, 58, "currently", 15, t["muted"])]
     rows = [("FOCUS", "CardCompare — a beginner-friendly credit-card advisor for India, live and improving."),
-            ("ALSO", "Preparing for remote AWS + Azure cloud internships. Zero experience, all proof of work."),
+            ("ALSO", "Preparing for remote AWS and Azure cloud internship opportunities."),
             ("LEARNING", "Azure AI App & Agent Developer (AI-103) and MERN stack, this semester.")]
     for i, (k, v) in enumerate(rows):
         y = 96 + i * 34
@@ -197,7 +223,7 @@ def open_to(t):
         y = 92 + i * 40
         b.append(f'<circle cx="60" cy="{y - 5}" r="4" fill="{t["accent"]}"/>')
         b.append(text(76, y, r, 15, t["text"], 600))
-    b.append(text(52, 192, "Student level, honest proof of work.", 12.5, t["muted"]))
+    b.append(text(52, 192, "Available for remote opportunities.", 12.5, t["muted"]))
     return svg(450, 210, "\n".join(b),
                "Open to remote cloud and AI internships, and websites for local businesses", t)
 
@@ -238,7 +264,7 @@ PROJECTS = [
     ("azure-projects", "Azure Projects", "AZURE · CLOUD",
      ["Contoso ERP architecture, Azure Design",
       "Playground app, and virtual-machine project",
-      "notes — cloud learning in public."],
+      "notes — hands-on cloud architecture practice."],
      "github.com/kailashpachipala/Azure-projects"),
 ]
 
@@ -314,6 +340,7 @@ def main():
         s = f"-{theme_name}.svg"
         save("stats" + s, stats(t))
         save("certs" + s, certs(t))
+        save("hackathons" + s, hackathons(t))
         save("languages" + s, languages(t))
         save("now" + s, now(t))
         save("education" + s, education(t))
