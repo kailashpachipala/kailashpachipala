@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="210" viewBox="0 0 450 210" role="img" aria-label="Certifications: AZ-900, AI-900, Oracle OCI Generative AI Professional">
+<title>Certifications: AZ-900, AI-900, Oracle OCI Generative AI Professional</title>
+<rect x="0.5" y="0.5" width="449" height="209" rx="18" fill="#FBFAF6" stroke="#DDD8CC"/>
+<rect x="28" y="30" width="5" height="150" rx="2.5" fill="#CDF564"/>
+<text x="52" y="48" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8A867B" text-anchor="start" letter-spacing="1.6">CERTIFICATIONS</text>
+<rect x="52" y="68" width="61" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="82.6" y="85.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">AZ-900</text>
+<text x="140" y="86" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">Azure Fundamentals</text>
+<text x="422" y="86" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="500" fill="#8A867B" text-anchor="end">Apr 2026</text>
+<rect x="52" y="112" width="61" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="82.6" y="129.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">AI-900</text>
+<text x="140" y="130" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">Azure AI Fundamentals</text>
+<text x="422" y="130" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="500" fill="#8A867B" text-anchor="end">Jun 2026</text>
+<rect x="52" y="156" width="40" height="26" rx="13" fill="#F0EDE3" stroke="#DDD8CC"/><text x="71.8" y="173.5" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#161616" text-anchor="middle">OCI</text>
+<text x="140" y="174" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">Oracle GenAI Professional</text>
+<text x="422" y="174" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="500" fill="#8A867B" text-anchor="end">2025</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img" aria-label="Featured projects">
+<title>Featured projects</title>
+<rect x="0.5" y="0.5" width="899" height="103" rx="18" fill="#161616" stroke="#2A2A2A"/>
+<text x="44" y="62" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#F4F1EA" text-anchor="start" letter-spacing="-0.5">Featured projects</text>
+<text x="856" y="62" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#77746E" text-anchor="end">PROOF OF WORK</text>
+<rect x="44" y="78" width="64" height="5" rx="2.5" fill="#CDF564"/>
+</svg>

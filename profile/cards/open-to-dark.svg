@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="210" viewBox="0 0 450 210" role="img" aria-label="Open to remote cloud and AI internships, and websites for local businesses">
+<title>Open to remote cloud and AI internships, and websites for local businesses</title>
+<rect x="0.5" y="0.5" width="449" height="209" rx="18" fill="#161616" stroke="#2A2A2A"/>
+<rect x="28" y="30" width="5" height="150" rx="2.5" fill="#CDF564"/>
+<text x="52" y="48" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#77746E" text-anchor="start" letter-spacing="1.6">OPEN TO</text>
+<circle cx="60" cy="87" r="4" fill="#CDF564"/>
+<text x="76" y="92" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F4F1EA" text-anchor="start">Remote cloud internships — AWS / Azure</text>
+<circle cx="60" cy="127" r="4" fill="#CDF564"/>
+<text x="76" y="132" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F4F1EA" text-anchor="start">AI/ML &amp; applied-AI internships</text>
+<circle cx="60" cy="167" r="4" fill="#CDF564"/>
+<text x="76" y="172" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F4F1EA" text-anchor="start">Websites for local businesses</text>
+<text x="52" y="192" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#A8A59E" text-anchor="start">Student level, honest proof of work.</text>
+</svg>

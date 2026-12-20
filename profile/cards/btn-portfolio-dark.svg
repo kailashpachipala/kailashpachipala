@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" role="img" aria-label="See my portfolio">
+<title>See my portfolio</title>
+<rect x="0.5" y="0.5" width="299" height="63" rx="18" fill="#161616" stroke="#2A2A2A"/>
+<rect x="0.5" y="0.5" width="299" height="63" rx="16" fill="#CDF564"/>
+<text x="150" y="40" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#161616" text-anchor="middle">See my portfolio</text>
+</svg>

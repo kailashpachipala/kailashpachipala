@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Now: building CardCompare, preparing for remote cloud internships, learning AI-103 and MERN">
+<title>Now: building CardCompare, preparing for remote cloud internships, learning AI-103 and MERN</title>
+<rect x="0.5" y="0.5" width="899" height="199" rx="18" fill="#FBFAF6" stroke="#DDD8CC"/>
+<rect x="32" y="34" width="5" height="132" rx="2.5" fill="#CDF564"/>
+<text x="60" y="58" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#161616" text-anchor="start" letter-spacing="1">NOW</text>
+<text x="122" y="58" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5C594F" text-anchor="start">currently</text>
+<text x="60" y="96" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8A867B" text-anchor="start" letter-spacing="1.6">FOCUS</text>
+<text x="176" y="96" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">CardCompare — a beginner-friendly credit-card advisor for India, live and improving.</text>
+<text x="60" y="130" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8A867B" text-anchor="start" letter-spacing="1.6">ALSO</text>
+<text x="176" y="130" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">Preparing for remote AWS + Azure cloud internships. Zero experience, all proof of work.</text>
+<text x="60" y="164" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8A867B" text-anchor="start" letter-spacing="1.6">LEARNING</text>
+<text x="176" y="164" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#161616" text-anchor="start">Azure AI App &amp; Agent Developer (AI-103) and MERN stack, this semester.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" aria-label="Recently updated public repositories">
+<title>Recently updated public repositories</title>
+<rect x="0.5" y="0.5" width="899" height="275" rx="18" fill="#FBFAF6" stroke="#DDD8CC"/>
+<text x="44" y="46" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8A867B" text-anchor="start" letter-spacing="1.6">RECENTLY UPDATED PUBLIC REPOS</text>
+<text x="44" y="86" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#8A867B" text-anchor="start">18 Dec 2026</text>
+<text x="180" y="86" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#161616" text-anchor="start">cardcompare</text>
+<text x="470" y="86" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C594F" text-anchor="start">credit-card advisor, live</text>
+<text x="44" y="122" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#8A867B" text-anchor="start">15 Dec 2026</text>
+<text x="180" y="122" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#161616" text-anchor="start">AI-103-</text>
+<text x="470" y="122" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C594F" text-anchor="start">Azure AI app &amp; agent developer learning</text>
+<text x="44" y="158" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#8A867B" text-anchor="start">14 Dec 2026</text>
+<text x="180" y="158" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#161616" text-anchor="start">mern_stack-frontend</text>
+<text x="470" y="158" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C594F" text-anchor="start">MERN stack frontend practice</text>
+<text x="44" y="194" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#8A867B" text-anchor="start">07 Dec 2026</text>
+<text x="180" y="194" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#161616" text-anchor="start">Azure-projects</text>
+<text x="470" y="194" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C594F" text-anchor="start">Azure architecture &amp; VM notes</text>
+<text x="44" y="230" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#8A867B" text-anchor="start">01 Dec 2026</text>
+<text x="180" y="230" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#161616" text-anchor="start">remote-console</text>
+<text x="470" y="230" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C594F" text-anchor="start">web remote for PCs on the same Wi-Fi</text>
+</svg>
